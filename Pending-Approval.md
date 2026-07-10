@@ -4,7 +4,6 @@
 
 * owo.codes, fsp          _file host??? no subdomains_
 * dynadot.com, fsp
-* pages.dev, fsp
 * firebaseapp.com, fsp
 * blogspot.com, fpp
 * ultasrv.com, fsp
