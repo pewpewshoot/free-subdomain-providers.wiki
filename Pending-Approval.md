@@ -23,9 +23,6 @@
 * tweb.ru, fsp
 * herokuapp.com, fsp
 * humorme.info, fsp
-* nichesite.org, fsp
-* social-networking.me, fsp
-* page.link, fsp
 * webflow.io, fsp
 * adestra.com, fsp
 * cabanova.com, fsp
