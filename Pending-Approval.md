@@ -34,7 +34,6 @@
 * finance.blog, fsp
 * boxmode.io, fsp
 * fastly.net, fsp
-* user.fm, fsp
 * elfsig.ht, fsp
 * lpages.co, fsp
 * soundestlink.com, fsp
