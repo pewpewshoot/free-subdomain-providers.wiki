@@ -2,7 +2,7 @@
 **SOME OF THESE MAY AS WELL BE SCAMS PROCEED AT YOUR OWN DISCRETION**
 ### FORMAT: example.com, fsp //author's note
 
-* owo.codes, fsp          //file host??? no subdomains
+* owo.codes, fsp          _file host??? no subdomains_
 * dynadot.com, fsp
 * pages.dev, fsp
 * firebaseapp.com, fsp
@@ -49,7 +49,7 @@
 * brizy.site, fsp
 * whi.ir, fsp
 * cloudfront.net, fsp
-* w3schools.com/spaces, fsp          //free subdomain do i consider it a page tho
+* w3schools.com/spaces, fsp          _free subdomain do i consider it a page tho_
 * fo.team, fsp
 * ukit.me, fsp
 * surge.sh, fsp
