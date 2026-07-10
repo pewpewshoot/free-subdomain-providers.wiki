@@ -4,7 +4,7 @@
 > [!NOTE]
 > **SOME OF THESE MAY AS WELL BE SCAMS PROCEED AT YOUR OWN DISCRETION!** 
 > **The providers present in this list perform regionblocks and block vpns therefore I'm unable to verify them;
-> if you want, please check out these services for me, open an issue and I'll add them to the list.**
+> if you want, please check out these services for me, open an issue and I'll add them to the list.**  
 >FORMAT: example.com, fsp //author's note
 
 
