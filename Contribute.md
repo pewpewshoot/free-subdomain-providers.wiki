@@ -14,4 +14,5 @@ Are these services even free?
 - weebly.com, fsp works in eu and na probably
 - hop.ru, fsp russia and belarus probably
 - xsph.ru, fsp russia and belarus probably
+* weeblysite.com, fsp
 
