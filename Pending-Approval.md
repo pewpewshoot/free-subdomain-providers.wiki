@@ -1,7 +1,7 @@
 # PENDING VERIFICATION LIST
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square) ![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.svg?v=103) [Features](#features) | [Providers](https://github.com/pewpewshoot/free-subdomain-providers/wiki) | [Unapproved Providers](https://github.com/pewpewshoot/free-subdomain-providers/wiki/Pending-Approval) | [Contribute to the approval process](https://github.com/pewpewshoot/free-subdomain-providers/wiki/Contribute)  
 **SOME OF THESE MAY AS WELL BE SCAMS PROCEED AT YOUR OWN DISCRETION**
-### FORMAT: example.com, fsp //author's note
+**FORMAT: example.com, fsp //author's note**
 
 * owo.codes, fsp          _file host??? no subdomains_
 * dynadot.com, fsp
