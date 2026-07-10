@@ -11,10 +11,7 @@
 * 10web.me, fsp
 * hostfree.pw, fsp
 * regruhosting.ru, fsp
-* hoster-test.ru, fsp
-* mybluehost.me, fsp
 * dreamhosters.com, fsp
-* weeblysite.com, fsp
 * cleverapps.io, fsp
 * atspace.com, fsp
 * clodui.com, fsp
