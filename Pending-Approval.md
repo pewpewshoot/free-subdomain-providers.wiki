@@ -50,8 +50,6 @@
 * ukit.me, fsp
 * surge.sh, fsp
 * glitch.com, fsp
-* gomix.me, fsp
-* gomix.com, fsp
 * ugu.pl, fsp
 * cloudns.ch, fsp
 * framer.app. fsp
