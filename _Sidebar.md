@@ -1,3 +1,3 @@
-[here](https://github.com/pewpewshoot/free-subdomain-providers/wiki)
-[here](https://github.com/pewpewshoot/free-subdomain-providers/wiki/Pending-Approval)
-[here](https://github.com/pewpewshoot/free-subdomain-providers/wiki/Contribute)
+- [Wiki](https://github.com/pewpewshoot/free-subdomain-providers/wiki)
+- [Pending Approval](https://github.com/pewpewshoot/free-subdomain-providers/wiki/Pending-Approval)
+- [Contribute](https://github.com/pewpewshoot/free-subdomain-providers/wiki/Contribute)
