@@ -7,7 +7,7 @@
 > the providers present in this list perform regionblocks and block vpns therefore I'm unable to verify them;
 > if you want, please check out these services for me, open an issue and I'll add them to the list
 
-### FORMAT: example.com, fsp //author's note
+**FORMAT: example.com, fsp //author's note**
 
 
 Are these services even free?
