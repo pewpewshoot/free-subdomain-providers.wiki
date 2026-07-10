@@ -6,7 +6,6 @@
 > Format: example.com, fsp, _author's note_
 
 * owo.codes, fsp,  _file host??? no subdomains_
-* dynadot.com, fsp
 * firebaseapp.com, fsp
 * blogspot.com, fpp
 * ultasrv.com, fsp
