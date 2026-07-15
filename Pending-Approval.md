@@ -47,7 +47,6 @@
 * fo.team, fsp
 * ukit.me, fsp
 * surge.sh, fsp
-* glitch.com, fsp
 * ugu.pl, fsp
 * cloudns.ch, fsp
 * framer.app. fsp
