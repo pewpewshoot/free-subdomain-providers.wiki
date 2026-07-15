@@ -44,7 +44,6 @@
 * whi.ir, fsp
 * cloudfront.net, fsp
 * w3schools.com/spaces, fsp, _free subdomain do i consider it a page tho_
-* ukit.me, fsp
 * surge.sh, fsp
 * ugu.pl, fsp
 * cloudns.ch, fsp
