@@ -36,7 +36,6 @@
 * elfsig.ht, fsp
 * lpages.co, fsp
 * soundestlink.com, fsp
-* myshopify.com, fsp
 * flazio.com, fsp
 * bitbucket.io, fsp
 * emlnk.com, fsp
