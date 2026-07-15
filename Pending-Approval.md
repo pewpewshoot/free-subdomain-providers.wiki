@@ -13,7 +13,6 @@
 * regruhosting.ru, fsp
 * dreamhosters.com, fsp
 * cleverapps.io, fsp
-* atspace.com, fsp
 * clodui.com, fsp
 * webstarts.com, fsp
 * wixsite.com, fsp
