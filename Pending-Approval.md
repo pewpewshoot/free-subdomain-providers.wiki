@@ -9,8 +9,6 @@
 * firebaseapp.com, fsp
 * blogspot.com, fpp
 * ultasrv.com, fsp
-* 10web.cloud, fsp
-* 10web.me, fsp
 * hostfree.pw, fsp
 * regruhosting.ru, fsp
 * dreamhosters.com, fsp
