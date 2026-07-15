@@ -43,8 +43,6 @@
 * brizy.site, fsp
 * whi.ir, fsp
 * cloudfront.net, fsp
-* w3schools.com/spaces, fsp, _free subdomain do i consider it a page tho_
-* surge.sh, fsp
 * ugu.pl, fsp
 * cloudns.ch, fsp
 * framer.app. fsp
