@@ -23,7 +23,6 @@
 * adestra.com, fsp
 * cabanova.com, fsp
 * wbsprt.com, fsp
-* sendibt3.com, fsp
 * mystrikingly.com, fsp
 * finance.blog, fsp
 * boxmode.io, fsp
