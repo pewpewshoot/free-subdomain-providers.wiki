@@ -30,7 +30,6 @@
 * finance.blog, fsp
 * boxmode.io, fsp
 * fastly.net, fsp
-* elfsig.ht, fsp
 * soundestlink.com, fsp
 * flazio.com, fsp
 * bitbucket.io, fsp
