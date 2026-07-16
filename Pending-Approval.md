@@ -25,7 +25,6 @@
 * finance.blog, fsp
 * boxmode.io, fsp
 * fastly.net, fsp
-* soundestlink.com, fsp
 * flazio.com, fsp
 * bitbucket.io, fsp
 * emlnk.com, fsp
