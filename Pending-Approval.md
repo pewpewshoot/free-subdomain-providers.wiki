@@ -31,7 +31,6 @@
 * boxmode.io, fsp
 * fastly.net, fsp
 * elfsig.ht, fsp
-* lpages.co, fsp
 * soundestlink.com, fsp
 * flazio.com, fsp
 * bitbucket.io, fsp
