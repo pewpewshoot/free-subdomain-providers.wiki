@@ -26,7 +26,6 @@
 * sendibt3.com, fsp
 * mystrikingly.com, fsp
 * sharepoint.com, other
-* ic0.app, fsp
 * finance.blog, fsp
 * boxmode.io, fsp
 * fastly.net, fsp
