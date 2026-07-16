@@ -14,7 +14,6 @@
 * dreamhosters.com, fsp
 * cleverapps.io, fsp
 * cloudui.com, fsp
-* webstarts.com, fsp
 * wixsite.com, fsp
 * tweb.ru, fsp
 * herokuapp.com, fsp
