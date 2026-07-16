@@ -20,7 +20,6 @@
 * humorme.info, fsp
 * webflow.io, fsp
 * adestra.com, fsp
-* cabanova.com, fsp
 * wbsprt.com, fsp
 * mystrikingly.com, fsp
 * finance.blog, fsp
