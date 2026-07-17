@@ -32,3 +32,27 @@
 * cloudfront.net, fsp
 * ugu.pl, fsp
 * cloudns.ch, fsp
+* RoyalWebHosting.net
+* awardspace.com
+* googiehost.com
+* freehostia.com
+* atspace.com
+* freehostingnoads.net	
+* freewebs.com
+* host-ed.net
+* webfreehosting.net
+* razyhosting.com
+* uhostall.com
+* freewebpagehost.net
+* filetruth.com
+* 1freehosting.com
+* speedhost247.com
+* freewebsitehosting.com
+* tekcities.com
+* angelfire.com
+* VimlyHost.net
+* tvheaven.com
+* webhostforasp.net
+* tekcities.com
+* freehostingnoads.net
+* freewebs.com
