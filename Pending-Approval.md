@@ -17,7 +17,6 @@
 * wixsite.com, fsp
 * tweb.ru, fsp
 * herokuapp.com, fsp
-* humorme.info, fsp
 * webflow.io, fsp
 * adestra.com, fsp
 * wbsprt.com, fsp
