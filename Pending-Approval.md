@@ -33,4 +33,3 @@
 * cloudfront.net, fsp
 * ugu.pl, fsp
 * cloudns.ch, fsp
-* framer.app. fsp
