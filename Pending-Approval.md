@@ -15,7 +15,6 @@
 * cleverapps.io, fsp
 * cloudui.com, fsp
 * wixsite.com, fsp
-* tweb.ru, fsp
 * herokuapp.com, fsp
 * webflow.io, fsp
 * adestra.com, fsp
