@@ -5,6 +5,7 @@
 > **If you want, please check out these services for me, open an issue and I'll add them to the list.**  
 > Format: example.com, fsp, _author's note_
 
+* https://int.yt/ add
 * owo.codes, fsp,  _file host??? no subdomains_
 * firebaseapp.com, fsp
 * blogspot.com, fpp
