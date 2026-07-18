@@ -10,7 +10,6 @@
 * blogspot.com, fpp
 * ultasrv.com, fsp
 * hostfree.pw, fsp
-* regruhosting.ru, fsp
 * dreamhosters.com, fsp
 * cleverapps.io, fsp
 * cloudui.com, fsp
