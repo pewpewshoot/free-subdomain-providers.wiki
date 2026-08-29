@@ -35,6 +35,7 @@ For more info about the other options check out the [original repo](https://gith
    | [wordpress.com](https://wordpress.com) |  Start free with a wordpress.com subdomain, .blog and .com domains are available for free for the first year| fsp | ✅  |
    | [x10hosting.com](https://x10hosting.com) |  Works fine, unfortunately the only domains available are x10.mx x10.bz and elementfx.com| fsp | ✅  |
    | [github.io](https://docs.github.com/en/pages) |  Host your own website directly on github, following [this guide](https://docs.github.com/en/pages/quickstart) | fsp | ✅  |
+   | [codeberg.page](https://codeberg.page/) |  Host your own website directly on codeberg, an alternative to github | fsp | ✅  |
    | [ngrok.com](https://ngrok.com) |  The only free subdomain is ngrok-free.dev, very beautiful ik | fsp | ✅  |
    | [pages.dev](https://pages.dev) |  Free subdomain provided by Cloudflare themselves | fsp | ✅  |
    | [replit.com](https://replit.com) |  Replit provides a free subdomain in the format <your-live-app-subdomain-name>.replit.app | fsp | ✅  |
@@ -51,8 +52,10 @@ For more info about the other options check out the [original repo](https://gith
    | [ngo.us](https://nic.ngo.us) |  dedicated to legitimate nonprofit organizations and public online presences | fsp | ✅  |
    | [azote.org](https://azote.org)|  free subdomains, asso.st, fr.nf , ze.cx, infos.st | fsp | ✅  |
    | [iz.rs](https://iz.rs/postupak_registracije) |  serbian subdomain provider | fsp | ✅  |
+   | [now.cc](https://now.cc) |  free now.cc subdomain | fsp | ✅  |
    | [zone.id](https://zone.id) |  free net.to and zone.id subdomains | fsp | ✅  |
    | [int.yt](https://int.yt) |  int.yt, nc.to, rh.to, yn.to, gw.to subdomains | fsp | ✅  |
+   | [my-place.us](https://my-place.us) |  my-place.us subdomain | fsp | ✅  |
    | [is-really.cool](https://github.com/is-amazing/register) |  a place for software devs to host their projects and personal websites for free | fsp | ✅  |
    | [wip.la & cluster.ws](https://github.com/Olivr/free-domain) |  [not working anymore, might get resolved](https://github.com/Olivr/free-domain#free-domains-for-developers) | fsp | ❌  |
    | [jsid.dev](https://github.com/namtxs/jsid.dev) |  free identity for developers on the web | fsp | ✅  |
