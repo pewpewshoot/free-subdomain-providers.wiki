@@ -11,7 +11,3 @@
 
 Are these services even free?
 
-* hubside.fr, fsp, works in eu and na probably
-* weebly.com, fsp, works in eu and na probably
-* weeblysite.com, fsp, works in eu and na probably
-
