@@ -37,7 +37,6 @@
 * atspace.com
 * freehostingnoads.net	
 * freewebs.com
-* host-ed.net
 * webfreehosting.net
 * razyhosting.com
 * uhostall.com
@@ -52,5 +51,4 @@
 * tvheaven.com
 * webhostforasp.net
 * tekcities.com
-* freehostingnoads.net
 * freewebs.com
